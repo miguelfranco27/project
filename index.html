@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Miguel Franco, designer em Mogi das Cruzes. Crio logos, identidade visual, banners, cartazes e sites para pequenos negócios. Peça um orçamento.">
+    <meta name="theme-color" content="#0F0E0E">
+    <link rel="canonical" href="https://miguelfranco27.github.io/Portifolio/">
+
+    <!-- Prévia quando o link é enviado no WhatsApp, Instagram e LinkedIn -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:title" content="Miguel Franco | Design para o seu negócio">
+    <meta property="og:description" content="Logos, identidade visual, banners, cartazes e sites. Veja os projetos e peça um orçamento pelo WhatsApp.">
+    <meta property="og:url" content="https://miguelfranco27.github.io/Portifolio/">
+    <meta property="og:image" content="https://miguelfranco27.github.io/Portifolio/imagemtm.jpg">
+
+    <title>Miguel Franco | Design para negócios em Mogi das Cruzes</title>
+
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230F0E0E'/%3E%3Ctext x='28' y='43' font-family='Arial' font-weight='800' font-size='30' text-anchor='middle' fill='white'%3Emf%3C/text%3E%3Ccircle cx='47' cy='41' r='4' fill='%23FE2E4B'/%3E%3C/svg%3E">
+
+    <!-- FONTES: Space Grotesk (títulos, logo, botões) e Manrope (parágrafos) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Estilo dos blocos novos e fonte dos títulos -->
+    <style>
+        /* FONTE TECH: para trocar, mude o nome 'Space Grotesk' abaixo
+           (e o nome no link das fontes lá em cima) */
+        h1, h2, h3, h4,
+        .logo,
+        .eyebrow,
+        .button,
+        .nav-links a,
+        .section-label,
+        .project-category,
+        .project-index,
+        .project-link,
+        .featured-badge,
+        .featured-tags li,
+        .availability,
+        .hero-card-top,
+        .hero-card-bottom,
+        .hero-footer a,
+        .footer-bottom,
+        .about-brand,
+        .text-link,
+        .fast-strip-label,
+        .projects-subtitle,
+        .steps-title {
+            font-family: 'Space Grotesk', 'Manrope', system-ui, sans-serif !important;
+        }
+
+        .fast-strip {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 24px;
+            flex-wrap: wrap;
+            margin: 0 0 32px;
+            padding: 28px 32px;
+            border-radius: 24px;
+            border: 1px solid rgba(254, 46, 75, 0.5);
+            background: linear-gradient(135deg, rgba(254, 46, 75, 0.22), rgba(158, 16, 41, 0.12));
+        }
+
+        .fast-strip-label {
+            margin: 0 0 6px;
+            font-size: 13px;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: #FE2E4B;
+        }
+
+        .fast-strip h3 {
+            margin: 0 0 6px;
+            font-size: clamp(22px, 3.4vw, 32px);
+            line-height: 1.2;
+            color: #FFFFFF;
+        }
+
+        .fast-strip p {
+            margin: 0;
+            font-size: 15px;
+            color: #D8D2D4;
+        }
+
+        .featured-extra {
+            margin: 24px 0 48px;
+            padding: 32px;
+            border-radius: 24px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            background: rgba(255, 255, 255, 0.04);
+        }
+
+        .featured-extra h4 {
+            margin: 0 0 12px;
+            font-size: 14px;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: #FE2E4B;
+        }
+
+        .featured-extra > p {
+            margin: 0 0 24px;
+            max-width: 760px;
+            font-size: 16px;
+            line-height: 1.7;
+            color: #D8D2D4;
+        }
+
+        .featured-extra-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 16px;
+        }
+
+        .featured-extra-grid figure {
+            margin: 0;
+            overflow: hidden;
+            border-radius: 16px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            background: #161316;
+            aspect-ratio: 16 / 10;
+        }
+
+        .featured-extra-grid img {
+            display: block;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .featured-extra-wide {
+            margin: 16px 0 0;
+            overflow: hidden;
+            border-radius: 16px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            background: #161316;
+            aspect-ratio: 21 / 9;
+        }
+
+        .featured-extra-wide img {
+            display: block;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        @media (max-width: 640px) {
+            .fast-strip,
+            .featured-extra {
+                padding: 22px 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+
+    <!-- NAVEGAÇÃO -->
+    <header class="header">
+        <nav class="navbar" aria-label="Principal">
+
+            <a href="#inicio" class="logo" aria-label="MF início">
+                mf<span>.</span>
+            </a>
+
+            <button class="menu-toggle"
+                    aria-label="Abrir menu"
+                    aria-expanded="false"
+                    aria-controls="nav-links">
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#servicos">Serviços</a></li>
+                <li><a href="#projetos">Projetos</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#contato" class="nav-contact">Contato ↗</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+
+    <main>
+
+        <!-- HERO -->
+        <section class="hero" id="inicio">
+
+            <div class="hero-glow"></div>
+
+            <div class="hero-card reveal">
+
+                <div class="hero-card-top">
+                    <span>MF — MIGUEL FRANCO</span>
+
+                    <!-- Para trocar o texto da etiqueta, edite a linha abaixo -->
+                    <span class="availability">
+                        <span class="status-dot"></span>
+                        Orçamento sem compromisso
+                    </span>
+                </div>
+
+                <div class="hero-content">
+
+                    <p class="eyebrow">
+                        DESIGNER EM MOGI DAS CRUZES
+                    </p>
+
+                    <h1>
+                        Design que faz seu negócio ser notado
+                        <span>e passar confiança.</span>
+                    </h1>
+
+                    <p class="hero-description">
+                        Crio logos, identidade visual, banners, cartazes
+                        e sites para pequenos negócios. Tudo pensado para
+                        o seu cliente entender o que você faz e entrar
+                        em contato.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a href="https://wa.me/5511968504974?text=Ol%C3%A1%2C%20Miguel!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20um%20or%C3%A7amento."
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="button button-primary">
+                            Pedir orçamento no WhatsApp <span>↗</span>
+                        </a>
+
+                        <a href="#projetos" class="button button-outline">
+                            Ver projetos
+                        </a>
+                    </div>
+
+                </div>
+
+                <div class="hero-card-bottom">
+                    <span>LOGOS</span>
+                    <span>IDENTIDADE VISUAL</span>
+                    <span>BANNERS E CARTAZES</span>
+                    <span>SITES</span>
+                </div>
+
+            </div>
+
+            <div class="hero-footer">
+                <span></span>
+                <a href="#servicos">ROLE PARA EXPLORAR ↓</a>
+            </div>
+
+        </section>
+
+
+        <!-- SERVIÇOS -->
+        <section class="services-section section-padding" id="servicos">
+
+            <div class="section-label reveal">
+                <span>O QUE FAÇO</span>
+                <span>SERVIÇOS</span>
+            </div>
+
+            <div class="section-heading reveal">
+                <h2>O que posso criar <span>para você.</span></h2>
+                <p>
+                    Se você não sabe o que o seu negócio precisa,
+                    me chame e a gente descobre juntos.
+                </p>
+            </div>
+
+            <!-- FAIXA DE PRESSA
+                 Edite o título e o texto abaixo. Só mantenha o prazo de 1 dia se você consegue cumprir. -->
+            <div class="fast-strip reveal">
+                <div>
+                    <p class="fast-strip-label">Para quem tem pressa</p>
+                    <h3>Logo e site em até 1 dia</h3>
+                    <p>Me chame e eu te digo o que cabe no seu caso.</p>
+                </div>
+
+                <a href="https://wa.me/5511968504974?text=Ol%C3%A1%2C%20Miguel!%20Preciso%20de%20algo%20r%C3%A1pido.%20Quero%20um%20or%C3%A7amento."
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="button button-primary">
+                    Quero para hoje <span>↗</span>
+                </a>
+            </div>
+
+            <div class="services-grid">
+
+                <article class="service-card reveal">
+                    <div class="service-icon" aria-hidden="true">◈</div>
+                    <h3>Logo e identidade visual</h3>
+                    <p>
+                        Logo, cores e modelos para o seu negócio
+                        ter cara de empresa em tudo o que divulgar,
+                        na internet e no papel.
+                    </p>
+                </article>
+
+                <article class="service-card reveal">
+                    <div class="service-icon" aria-hidden="true">✳</div>
+                    <h3>Banners e cartazes</h3>
+                    <p>
+                        Artes para promoções, lançamentos, fachada,
+                        eventos e redes sociais, prontas para imprimir
+                        ou postar.
+                    </p>
+                </article>
+
+                <article class="service-card reveal">
+                    <div class="service-icon" aria-hidden="true">↗</div>
+                    <h3>Sites e páginas de contato</h3>
+                    <p>
+                        Uma página profissional para o seu negócio
+                        aparecer no Google e receber pedidos de
+                        orçamento direto no WhatsApp.
+                    </p>
+                </article>
+
+            </div>
+
+            <h3 class="steps-title reveal">Como funciona</h3>
+
+            <ol class="steps reveal">
+                <li>
+                    <h3>Conversa</h3>
+                    <p>Você me conta o que o negócio faz e o que precisa. Pelo WhatsApp mesmo.</p>
+                </li>
+                <li>
+                    <h3>Proposta</h3>
+                    <p>Eu envio o que será feito, valor e prazo por escrito para você aprovar.</p>
+                </li>
+                <li>
+                    <h3>Criação e ajustes</h3>
+                    <p>Você vê a arte antes de ficar pronta e pede o que quiser mudar.</p>
+                </li>
+                <li>
+                    <h3>Entrega</h3>
+                    <p>Você recebe tudo pronto para usar e eu explico como aproveitar.</p>
+                </li>
+            </ol>
+
+        </section>
+
+
+        <!-- PROJETOS -->
+        <section class="projects-section section-padding" id="projetos">
+
+            <div class="section-label reveal">
+                <span>PORTFÓLIO</span>
+                <span>PROJETOS SELECIONADOS</span>
+            </div>
+
+            <div class="section-heading reveal">
+                <h2>Trabalhos que <span>ganharam forma.</span></h2>
+                <p>
+                    Projetos de design para diferentes tipos de negócio.
+                </p>
+            </div>
+
+
+            <!-- PROJETO EM DESTAQUE
+                 Para trocar: mude a imagem (arte-no-tacho.jpg), o link do botão "Ver o site"
+                 e o texto abaixo. Se a imagem não existir, aparece só o fundo vermelho escuro. -->
+            <article class="featured-card reveal">
+
+                <div class="featured-image">
+                    <span class="featured-badge">Projeto em destaque</span>
+                    <img src="img/Captura de tela 2026-11-26 114840.png"
+                         alt="Site do Arte no Tacho aberto no computador e no celular"
+                         loading="lazy"
+                         onerror="this.style.display='none'">
+                </div>
+
+                <div class="featured-body">
+                    <p class="project-category">SITE</p>
+                    <h3>Arte no Tacho</h3>
+                    <p>
+                        Site criado para apresentar o Arte no Tacho,
+                        presente na Feira Noturna de Suzano, e facilitar
+                        o contato dos clientes.
+                    </p>
+
+                    <ul class="featured-tags">
+                        <li>Web design</li>
+                        <li>Site</li>
+                        <li>Feira Noturna de Suzano</li>
+                    </ul>
+
+                    <div class="featured-actions">
+                        <!-- TROQUE o # pelo endereço do site quando estiver no ar -->
+                        <a href="#"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="button button-primary">
+                            Ver o site <span>↗</span>
+                        </a>
+
+                        <a href="#contato" class="button button-outline">
+                            Quero algo assim
+                        </a>
+                    </div>
+                </div>
+
+            </article>
+
+
+                       <!-- DETALHES DO PROJETO EM DESTAQUE
+                 Salve as imagens na mesma pasta do site com estes nomes:
+                 arte-no-tacho-2.jpg, arte-no-tacho-3.jpg, arte-no-tacho-4.jpg e arte-no-tacho-5.jpg (larga).
+                 Imagem que não existir some sozinha. Edite o parágrafo com a história real do projeto. -->
+            <div class="featured-extra reveal">
+
+                <h4>Sobre o projeto</h4>
+
+                <p>
+                    O objetivo foi dar ao Arte no Tacho um endereço próprio
+                    na internet, com as informações principais organizadas
+                    de forma simples e um caminho direto para o cliente
+                    entrar em contato.
+                </p>
+
+                <div class="featured-extra-grid">
+
+                    <figure>
+                        <img src="img/arte no tacho.jpg"
+                             alt="Página inicial do site do Arte no Tacho"
+                             loading="lazy"
+                             onerror="this.parentElement.style.display='none'">
+                    </figure>
+
+                                      <figure>
+                        <a href="https://artenotacho.netlify.app/"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="figure-link"
+                           aria-label="Ver projeto Arte no Tacho (abre em nova aba)">
+                            <img src="img/image.png"
+                                 alt="Detalhe do site do Arte no Tacho"
+                                 loading="lazy"
+                                 onerror="this.closest('figure').style.display='none'">
+                            <span class="figure-overlay">Ver projeto ↗</span>
+                        </a>
+                    </figure>
+
+                    <figure>
+                        <img src="arte-no-tacho-4.jpg"
+                             alt="Site do Arte no Tacho no celular"
+                             loading="lazy"
+                             onerror="this.parentElement.style.display='none'">
+                    </figure>
+
+                </div>
+
+                <figure class="featured-extra-wide">
+                    <img src="arte-no-tacho-5.jpg"
+                         alt="Visão geral do site do Arte no Tacho"
+                         loading="lazy"
+                         onerror="this.parentElement.style.display='none'">
+                </figure>
+
+            </div>
+
+
+            <p class="projects-subtitle reveal">Outros projetos</p>
+
+
+            <!-- PROJETO TMA -->
+            <article class="project-card reveal">
+
+                <div class="project-visuals">
+
+                    <div class="project-image">
+                        <img src="img/imagemtm.jpg"
+                             alt="Site da TMA Serralheria aberto em um notebook, com a frase Estruturas metálicas e soluções modernas para o seu projeto"
+                             loading="lazy">
+                        <span class="project-index">WEB DESIGN</span>
+                    </div>
+
+                 
+
+                </div>
+
+                <div class="project-details">
+                    <div>
+                        <span class="project-category">SERRALHERIA</span>
+                        <h3>TMA Serralheria</h3>
+                        <p>
+                            Logo, identidade visual e site com foco em
+                            clareza, apresentação dos serviços e um botão
+                            de orçamento sempre à vista.
+                        </p>
+                    </div>
+
+                    <a href=""
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="project-link">
+                        Ver projeto ↗
+                    </a>
+                </div>
+
+            </article>
+
+
+            <!-- PROJETO ISABEAUTY -->
+            <article class="project-card project-reverse reveal">
+
+                <div class="project-visuals">
+
+                    <div class="project-image">
+                        <img src="img/isab.jpg"
+                             alt="Página da IsaBeauty em um celular, com o logo, o perfil da profissional e o botão de WhatsApp para agendar"
+                             loading="lazy">
+                        <span class="project-index">DESIGN</span>
+                    </div>
+
+                  
+
+                </div>
+
+                <div class="project-details">
+                    <div>
+                        <span class="project-category">BELEZA E ESTÉTICA</span>
+                        <h3>IsaBeauty</h3>
+                        <p>
+                            Identidade e página pensadas para o celular,
+                            com perfil, inspirações e um botão grande de
+                            WhatsApp para a cliente agendar.
+                        </p>
+                    </div>
+
+                    <a href="https://www.behance.net/gallery/249249617/IsaBeauty-Projeto"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="project-link">
+                        Ver projeto ↗
+                    </a>
+                </div>
+
+            </article>
+
+
+            <!-- PROJETO VANT -->
+            <article class="project-card reveal">
+
+                <div class="project-visuals">
+
+                    <div class="project-image">
+                        <img src="img/pj3 - Copia.jpg"
+                             alt="Site da construtora VANT em um notebook, com a frase Construção e reforma com método e organização"
+                             loading="lazy">
+                        <span class="project-index">WEB DESIGN</span>
+                    </div>
+
+                 
+
+                </div>
+
+                <div class="project-details">
+                    <div>
+                        <span class="project-category">CONSTRUÇÃO</span>
+                        <h3>VANT</h3>
+                        <p>
+                            Site para construtora, com layout limpo que
+                            transmite organização e credibilidade e
+                            o pedido de orçamento em destaque.
+                        </p>
+                    </div>
+
+                    <a href="https://www.behance.net/gallery/249251801/Projeto-Vant"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="project-link">
+                        Ver projeto ↗
+                    </a>
+                </div>
+
+            </article>
+
+
+            <div class="more-projects reveal">
+                <p>Quer conhecer outros trabalhos?</p>
+
+                <a href="https://www.behance.net/miguelfranco33"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="button button-outline">
+                    Explorar Behance ↗
+                </a>
+            </div>
+
+        </section>
+
+
+        <!-- SOBRE -->
+        <section class="about-section section-padding" id="sobre">
+
+            <div class="section-label reveal">
+                <span>SOBRE</span>
+                <span>MIGUEL FRANCO</span>
+            </div>
+
+            <div class="about-content reveal">
+
+                <div class="about-brand" aria-hidden="true">
+                    mf<span>.</span>
+                </div>
+
+                <div class="about-text">
+                    <p class="eyebrow">MIGUEL FRANCO</p>
+
+                    <h2>
+                        Criatividade com
+                        <span>pensamento estratégico.</span>
+                    </h2>
+
+                    <p>
+                        Sou designer e cuido da parte visual de pequenos
+                        negócios: logos, identidade visual, banners,
+                        cartazes e sites. Trabalho com isso desde 2022
+                        e atendo em Mogi das Cruzes e região.
+                    </p>
+
+                    <p>
+                        Também trabalho com suporte de TI, e levo esse
+                        cuidado para o design: entender o que você precisa,
+                        explicar sem enrolar e entregar o que foi
+                        combinado.
+                    </p>
+
+                    <a href="mailto:Francomiguel79a@gmail.com"
+                       class="text-link">
+                        Francomiguel79a@gmail.com ↗
+                    </a>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- CONTATO -->
+        <section class="contact-section section-padding" id="contato">
+
+            <div class="section-label reveal">
+                <span>CONTATO</span>
+                <span>VAMOS CRIAR?</span>
+            </div>
+
+            <div class="contact-panel reveal">
+
+                <p class="eyebrow">PRECISA DE LOGO, BANNER, CARTAZ OU SITE?</p>
+
+                <h2>
+                    Vamos deixar seu negócio
+                    <span>com cara profissional?</span>
+                </h2>
+
+                <p>
+                    Me conte o que você faz. Respondo pelo WhatsApp
+                    com os próximos passos e um valor.
+                </p>
+
+                <a href="https://wa.me/5511968504974?text=Ol%C3%A1%2C%20Miguel!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20um%20or%C3%A7amento."
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="button button-primary">
+                    Falar pelo WhatsApp ↗
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- RODAPÉ -->
+    <footer class="footer">
+
+        <div class="footer-top">
+
+            <a href="#inicio" class="logo footer-logo" aria-label="Voltar ao início">
+                mf<span>.</span>
+            </a>
+
+            <p>Logos, identidade visual, banners, cartazes e sites.</p>
+
+            <div class="footer-social">
+                <a href="https://www.behance.net/miguelfranco33"
+                   target="_blank" rel="noopener noreferrer">Behance ↗</a>
+
+                <a href="https://www.linkedin.com/in/miguel-franco-0a8492230"
+                   target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+
+                <a href="https://wa.me/5511968504974"
+                   target="_blank" rel="noopener noreferrer">WhatsApp ↗</a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <span>© <span id="year">2026</span> MF — Miguel Franco</span>
+            <a href="#inicio">VOLTAR AO TOPO ↑</a>
+        </div>
+
+    </footer>
+
+    <script src="scripts.js" defer></script>
+
+</body>
+</html>

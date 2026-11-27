@@ -92,7 +92,7 @@
         .featured-extra {
             margin: 24px 0 48px;
             padding: 32px;
-            border-radius: 24px;
+            border-radius: 24px; height: auto;
             border: 1px solid rgba(255, 255, 255, 0.1);
             background: rgba(255, 255, 255, 0.04);
         }
@@ -129,33 +129,38 @@
             aspect-ratio: 16 / 10;
         }
 
-        .featured-extra-grid img {
-            display: block;
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-        }
-        .featured-extra-wide {
-            margin: 16px 0 0;
-            overflow: hidden;
-            border-radius: 16px;
-            border: 1px solid rgba(255, 255, 255, 0.1);
-            background: #161316;
-            aspect-ratio: 21 / 9;
-        }
+.featured-extra-grid figure {
+    margin: 0;
+    overflow: hidden;
+    border-radius: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    background: #161316;
+    aspect-ratio: 16 / 7;
+}
 
-        .featured-extra-wide img {
-            display: block;
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-        }
-        @media (max-width: 640px) {
-            .fast-strip,
-            .featured-extra {
-                padding: 22px 20px;
-            }
-        }
+.featured-extra-grid img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.featured-extra-wide {
+    margin: 16px 0 0;
+    overflow: hidden;
+    border-radius: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    background: #161316;
+    aspect-ratio: 21 / 9;
+}
+
+.featured-extra-wide img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
     </style>
 </head>
 
@@ -207,14 +212,14 @@
                     <!-- Para trocar o texto da etiqueta, edite a linha abaixo -->
                     <span class="availability">
                         <span class="status-dot"></span>
-                        Orçamento sem compromisso
+                        
                     </span>
                 </div>
 
                 <div class="hero-content">
 
                     <p class="eyebrow">
-                        DESIGNER EM MOGI DAS CRUZES
+                        PRESENÇA DIGITAL PARA NEGÓCIOS
                     </p>
 
                     <h1>
@@ -223,10 +228,9 @@
                     </h1>
 
                     <p class="hero-description">
-                        Crio logos, identidade visual, banners, cartazes
-                        e sites para pequenos negócios. Tudo pensado para
-                        o seu cliente entender o que você faz e entrar
-                        em contato.
+                        Crio logos, identidade visual, banners e cartazes.
+                        Também desenvolvo sites profissionais para apresentar
+                        seu negócio na internet e facilitar o contato de novos clientes.
                     </p>
 
                     <div class="hero-actions">
@@ -375,7 +379,7 @@
 
                 <div class="featured-image">
                     <span class="featured-badge">Projeto em destaque</span>
-                    <img src="img/Captura de tela 2026-11-26 114840.png"
+                    <img decoding="async" src="img/arte no tacho.webp"
                          alt="Site do Arte no Tacho aberto no computador e no celular"
                          loading="lazy"
                          onerror="this.style.display='none'">
@@ -398,7 +402,7 @@
 
                     <div class="featured-actions">
                         <!-- TROQUE o # pelo endereço do site quando estiver no ar -->
-                        <a href="#"
+                        <a href="https://artenotacho.netlify.app/"
                            target="_blank"
                            rel="noopener noreferrer"
                            class="button button-primary">
@@ -414,7 +418,7 @@
             </article>
 
 
-                       <!-- DETALHES DO PROJETO EM DESTAQUE
+            <!-- DETALHES DO PROJETO EM DESTAQUE
                  Salve as imagens na mesma pasta do site com estes nomes:
                  arte-no-tacho-2.jpg, arte-no-tacho-3.jpg, arte-no-tacho-4.jpg e arte-no-tacho-5.jpg (larga).
                  Imagem que não existir some sozinha. Edite o parágrafo com a história real do projeto. -->
@@ -432,28 +436,15 @@
                 <div class="featured-extra-grid">
 
                     <figure>
-                        <img src="img/arte no tacho.jpg"
+                        <img decoding="async" src="img/Mockup de Laptop com Website Arte no Tacho (1).webp"
                              alt="Página inicial do site do Arte no Tacho"
                              loading="lazy"
                              onerror="this.parentElement.style.display='none'">
                     </figure>
 
-                                      <figure>
-                        <a href="https://artenotacho.netlify.app/"
-                           target="_blank"
-                           rel="noopener noreferrer"
-                           class="figure-link"
-                           aria-label="Ver projeto Arte no Tacho (abre em nova aba)">
-                            <img src="img/image.png"
-                                 alt="Detalhe do site do Arte no Tacho"
-                                 loading="lazy"
-                                 onerror="this.closest('figure').style.display='none'">
-                            <span class="figure-overlay">Ver projeto ↗</span>
-                        </a>
-                    </figure>
-
+                  
                     <figure>
-                        <img src="arte-no-tacho-4.jpg"
+                        <img decoding="async" src="arte-no-tacho-4.jpg"
                              alt="Site do Arte no Tacho no celular"
                              loading="lazy"
                              onerror="this.parentElement.style.display='none'">
@@ -462,7 +453,7 @@
                 </div>
 
                 <figure class="featured-extra-wide">
-                    <img src="arte-no-tacho-5.jpg"
+                    <img decoding="async" src="arte-no-tacho-5.jpg"
                          alt="Visão geral do site do Arte no Tacho"
                          loading="lazy"
                          onerror="this.parentElement.style.display='none'">
@@ -480,13 +471,11 @@
                 <div class="project-visuals">
 
                     <div class="project-image">
-                        <img src="img/imagemtm.jpg"
+                        <img decoding="async" src="img/imagemtm.webp"
                              alt="Site da TMA Serralheria aberto em um notebook, com a frase Estruturas metálicas e soluções modernas para o seu projeto"
                              loading="lazy">
-                        <span class="project-index">WEB DESIGN</span>
+                       
                     </div>
-
-                 
 
                 </div>
 
@@ -518,13 +507,11 @@
                 <div class="project-visuals">
 
                     <div class="project-image">
-                        <img src="img/isab.jpg"
+                        <img decoding="async" src="img/isab.webp"
                              alt="Página da IsaBeauty em um celular, com o logo, o perfil da profissional e o botão de WhatsApp para agendar"
                              loading="lazy">
-                        <span class="project-index">DESIGN</span>
+                     
                     </div>
-
-                  
 
                 </div>
 
@@ -556,13 +543,11 @@
                 <div class="project-visuals">
 
                     <div class="project-image">
-                        <img src="img/pj3 - Copia.jpg"
+                        <img decoding="async" src="img/pj3 - Copia.webp"
                              alt="Site da construtora VANT em um notebook, com a frase Construção e reforma com método e organização"
                              loading="lazy">
-                        <span class="project-index">WEB DESIGN</span>
+                      
                     </div>
-
-                 
 
                 </div>
 
@@ -716,6 +701,33 @@
     </footer>
 
     <script src="scripts.js" defer></script>
+
+    <script>
+        // Anima os elementos .reveal quando entram na área visível.
+        document.addEventListener("DOMContentLoaded", () => {
+            const elements = document.querySelectorAll(".reveal");
+            const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+            if (reducedMotion || !("IntersectionObserver" in window)) {
+                elements.forEach((element) => element.classList.add("active"));
+                return;
+            }
+
+            const observer = new IntersectionObserver((entries, currentObserver) => {
+                entries.forEach((entry) => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add("active");
+                        currentObserver.unobserve(entry.target);
+                    }
+                });
+            }, {
+                threshold: 0.12,
+                rootMargin: "0px 0px -40px 0px"
+            });
+
+            elements.forEach((element) => observer.observe(element));
+        });
+    </script>
 
 </body>
 </html>

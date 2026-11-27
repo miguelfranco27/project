@@ -1,7 +1,7 @@
 
 /* =========================================
-   MF — CREATIVE STUDIO
-   FUNCIONALIDADES DO SITE
+   MF — MIGUEL FRANCO
+   FUNCIONALIDADES E OTIMIZAÇÃO
 ========================================= */
 
 document.addEventListener("DOMContentLoaded", () => {
@@ -26,34 +26,37 @@ document.addEventListener("DOMContentLoaded", () => {
 
     if (menuToggle && navLinks) {
 
+        const closeMenu = () => {
+            navLinks.classList.remove("active");
+            menuToggle.setAttribute("aria-expanded", "false");
+            menuToggle.setAttribute("aria-label", "Abrir menu");
+        };
+
         menuToggle.addEventListener("click", () => {
 
-            const expanded =
+            const isOpen =
                 menuToggle.getAttribute("aria-expanded") === "true";
 
-            menuToggle.setAttribute(
-                "aria-expanded",
-                String(!expanded)
-            );
-
-            navLinks.classList.toggle("active");
+            if (isOpen) {
+                closeMenu();
+            } else {
+                navLinks.classList.add("active");
+                menuToggle.setAttribute("aria-expanded", "true");
+                menuToggle.setAttribute("aria-label", "Fechar menu");
+            }
 
         });
 
-        // Fecha o menu ao clicar em um link
+        // Fecha ao selecionar uma opção
         navLinks.querySelectorAll("a").forEach(link => {
+            link.addEventListener("click", closeMenu);
+        });
 
-            link.addEventListener("click", () => {
-
-                navLinks.classList.remove("active");
-
-                menuToggle.setAttribute(
-                    "aria-expanded",
-                    "false"
-                );
-
-            });
-
+        // Fecha ao pressionar ESC
+        document.addEventListener("keydown", event => {
+            if (event.key === "Escape") {
+                closeMenu();
+            }
         });
 
     }
@@ -65,47 +68,42 @@ document.addEventListener("DOMContentLoaded", () => {
 
     const revealElements = document.querySelectorAll(".reveal");
 
-    // Verifica se o navegador suporta IntersectionObserver
-    if ("IntersectionObserver" in window) {
+    const prefersReducedMotion =
+        window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-        const observer = new IntersectionObserver(
-            (entries) => {
+    // Evita animações desnecessárias
+    if (prefersReducedMotion || !("IntersectionObserver" in window)) {
 
-                entries.forEach(entry => {
-
-                    if (entry.isIntersecting) {
-
-                        entry.target.classList.add("active");
-
-                        // Para de observar depois que o elemento aparece
-                        observer.unobserve(entry.target);
-
-                    }
-
-                });
-
-            },
-            {
-                threshold: 0.12
-            }
-        );
-
-        // Observa todos os elementos com a classe reveal
         revealElements.forEach(element => {
-
-            observer.observe(element);
-
-        });
-
-    } else {
-
-        // Alternativa para navegadores antigos
-        revealElements.forEach(element => {
-
             element.classList.add("active");
+        });
+
+        return;
+    }
+
+    // Observa somente elementos ainda não exibidos
+    const observer = new IntersectionObserver((entries, observer) => {
+
+        entries.forEach(entry => {
+
+            if (entry.isIntersecting) {
+
+                entry.target.classList.add("active");
+
+                // Libera a observação após a animação
+                observer.unobserve(entry.target);
+
+            }
 
         });
 
-    }
+    }, {
+        threshold: 0.12,
+        rootMargin: "0px 0px -40px 0px"
+    });
+
+    revealElements.forEach(element => {
+        observer.observe(element);
+    });
 
 });
